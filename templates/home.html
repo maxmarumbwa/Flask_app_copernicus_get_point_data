@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERA5 Temperature Service</title>
+</head>
+
+<body>
+    <h1>ERA5 Temperature Data</h1>
+    <form method="POST">
+        <label>Latitude: <input type="text" name="lat" required></label><br><br>
+        <label>Longitude: <input type="text" name="lon" required></label><br><br>
+        <label>Start Date: <input type="date" name="start_date" required></label><br><br>
+        <label>End Date: <input type="date" name="end_date" required></label><br><br>
+        <label>Time (HH:MM): <input type="text" name="time" value="00:00" required></label><br><br>
+        <button type="submit">Get Temperature</button>
+    </form>
+</body>
+
+</html>
